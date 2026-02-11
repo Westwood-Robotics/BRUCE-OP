@@ -1,6 +1,8 @@
 # BRUCE-OP
 
-Repo for BRUCE Open-Platform.
+Public repo for BRUCE Open-Platform. 
+
+**Insiders/Partners/Customers: This repo is public and contains the binary version controller ONLY. Please refer to BRUCE-OP-dev repo for source code.**
 
 **Important Notice: Upgrading From Version 0.0.5 or Earlier**
 
