@@ -133,15 +133,15 @@ We suggest use terminator as an alternative terminal for Linux since we need to 
     ```
 6. In terminal 5, start low-level whole-body control thread.
     ```bash
-    python3 -m Play.Walking.low_level
+    Play/Demo/low_level-aarch64
     ```
 7. In terminal 6, start high-level footstep planning thread.
     ```bash
-    python3 -m Play.Walking.high_level
+    Play/Demo/high_level-aarch64
     ```
 8. In terminal 7, start top-level user input thread.
     ```bash
-    python3 -m Play.Walking.top_level
+    python3 -m Play.Demo.top_level
     ```
 
 ### Gamepad Operating
